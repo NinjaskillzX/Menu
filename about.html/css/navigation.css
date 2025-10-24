@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1E201E;
+}
+
+.border {
+    border-radius: none;
+    background-color: #295c7e;
+    padding: 4px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+
+ul li .side a {
+    float: right;
+}
+
+.content {
+    display: none;
+}
+
+.dropdown a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 16px; 
+}
+
+.dropdown .content {
+    position: absolute;
+    background-color: #000;
+    min-width: 100px;
+}
+
+.dropdown:hover .content {
+    display: block;
+}
+
+.dropdown a:hover {
+    background-color: #295c7e;
+}
+
+li {
+    float: left;
+}
+
+.mainmenu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: #295c7e;
+}
+
+.wrapper {
+    color: white;
+}
+
+.fixedb ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+
+}
+
+.fixedb li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.border2 {
+        border-radius: none;
+        background-color: #295c7e;
+        padding: 4px;
+}
+
+.footer {
+    text-decoration: underline;
+    color: #3c7fac;
+}
